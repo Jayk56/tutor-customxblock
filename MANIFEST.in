@@ -1,0 +1,3 @@
+include README.rst
+recursive-include tutor_customxblock/templates *
+recursive-include tutor_customxblock/xblock_source *
